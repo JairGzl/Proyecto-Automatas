@@ -1,14 +1,26 @@
-//Hola como estas
-"Hola Mundo"
-Como estas"
-"Hola mundo
-.1000  1000.
-+20
--20
-616843203
-5525
-X=5+5
-if (i=0;i++;i>10){
-    println("Hola es 1");
+public class Prueba2( )
+{
+   int f, x ; 
+   public vo calF(  )
+   {
+      int i ; 
+      i  ; 
+      f = 1 ; 
+      while ( i <= n )
+      {
+         f = f * i ;
+         i = i + 1 ; 
+      }
+      println ( f ) ; 
+    }   
+
+
+   public void main ( ) 
+   {
+       x  readInt( ) ; 
+       calF ( x );       
+       println ( f ) ; 
+   }
 }
+
 

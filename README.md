@@ -16,7 +16,7 @@ Analizador léxico y sintáctico para el lenguaje de los PDF de `archivos proyec
 
 ## Demostración desde PowerShell en Visual Studio Code (Windows)
 
-1. En VS Code, elige **Archivo → Abrir carpeta** y abre la raíz `C:\Users\Lenovo Yoga X380\Desktop\Tovexia\Proyecto-Automatas`, no la subcarpeta `Proyecto Automatas` donde están los `.java`.
+1. En VS Code, elige **Archivo → Abrir carpeta** y abre la raíz del repositorio clonado (`Proyecto-Automatas`), no la subcarpeta `Proyecto Automatas` donde están los `.java`.
 2. Elige **Terminal → Nueva terminal** y selecciona **PowerShell**. Comprueba que `java -version` y `javac -version` respondan. Se necesita un JDK 11 o posterior en el `PATH`; para esta demostración no se requieren extensiones de VS Code.
 3. Compila y ejecuta el ejemplo predeterminado:
 
