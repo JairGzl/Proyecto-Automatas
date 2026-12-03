@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Aplicacion — Léxico y sintaxis",
+            "request": "launch",
+            "mainClass": "Aplicacion",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Aplicacion — Solo léxico",
+            "request": "launch",
+            "mainClass": "Aplicacion",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": ["--solo-lexico"]
+        }
+    ]
+}

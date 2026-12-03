@@ -1,0 +1,4 @@
+/build/
+/salida/
+*.class
+__pycache__/

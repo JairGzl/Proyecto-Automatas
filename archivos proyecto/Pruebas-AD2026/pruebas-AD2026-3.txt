@@ -1,0 +1,17 @@
+public class Prueba3( )
+{
+   public void main ( ) 
+   {
+       int x ; 
+       x = nextInt( ) ; 
+       if ( x % 2 == 0)
+       {      
+           println ("par" ) ; 
+       }
+       else
+       {
+           println ("impar" ) ;            
+       }
+       println ( "bye" ) ; 
+   }
+}

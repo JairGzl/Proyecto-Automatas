@@ -168,6 +168,8 @@ public class Automata {
         e0.addTransicion("mas", e12.id);
         e12.esFinal = true;
         e12.tokenSiFinal = Tokens.SUMA;
+        e12.addTransicion("digito", e2.id);
+        e12.addTransicion("punto", e5.id);
 
         Estado e13 = nuevoEstado("Leyo '++'");
         e12.addTransicion("mas", e13.id);
@@ -185,6 +187,8 @@ public class Automata {
         e0.addTransicion("menos", e15.id);
         e15.esFinal = true;
         e15.tokenSiFinal = Tokens.RESTA;
+        e15.addTransicion("digito", e2.id);
+        e15.addTransicion("punto", e5.id);
 
         Estado e16 = nuevoEstado("Leyo '--'");
         e15.addTransicion("menos", e16.id);

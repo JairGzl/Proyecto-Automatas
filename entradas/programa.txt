@@ -1,0 +1,11 @@
+public class Ejemplo() {
+    public void main() {
+        int n;
+        n = nextInt();
+        if (n % 2 == 0) {
+            println("par", n);
+        } else {
+            println("impar", n);
+        }
+    }
+}

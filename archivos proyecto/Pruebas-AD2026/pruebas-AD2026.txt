@@ -1,0 +1,9 @@
+public class Prueba1( )
+{
+   double x , y , z ; 
+   public void main ( ) 
+   {
+       x = 100 - (( y + 4 ) / 2 + z ) * ( 20 + 5 ) ; 
+       println ( x ) ; 
+   }
+}

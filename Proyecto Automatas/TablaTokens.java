@@ -34,7 +34,11 @@ public class TablaTokens {
      * Devuelve la lista de entradas.
      */
     public List<Entrada> getEntradas() {
-        return entradas;
+        return List.copyOf(entradas);
+    }
+
+    public void clear() {
+        entradas.clear();
     }
 
     
